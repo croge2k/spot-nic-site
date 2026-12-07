@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — spöt-nic</title>
+<meta name="description" content="Help with spöt-nic: location alerts, price watches, reporting a price, and deleting your data.">
+<style>
+  :root{--bg:#0a0f0d;--panel:#111917;--ink:#e8f2ee;--muted:#93a8a1;--accent:#3ddc97;--line:#20302b}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+  main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+  header{border-bottom:1px solid var(--line);padding-bottom:1.25rem;margin-bottom:2rem}
+  .mark{display:flex;align-items:center;gap:.6rem;color:var(--accent);font-weight:700;letter-spacing:.02em}
+  .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 .25rem rgba(61,220,151,.15)}
+  h1{font-size:1.9rem;line-height:1.2;margin:1rem 0 .5rem}
+  .meta{color:var(--muted);font-size:.9rem;margin:0}
+  h2{font-size:1.15rem;margin:2.25rem 0 .6rem}
+  p,li{color:#d7e5df}
+  ul{padding-left:1.15rem}
+  li{margin:.35rem 0}
+  strong{color:#fff}
+  a{color:var(--accent)}
+  .contact{background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:1.1rem 1.25rem;margin:1.5rem 0}
+  .contact p{margin:.25rem 0}
+  .big{font-size:1.15rem;font-weight:600}
+  footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="mark"><span class="dot"></span>spöt-nic</div>
+  <h1>Support</h1>
+  <p class="meta">Help with price alerts, watches and reports.</p>
+</header>
+
+<div class="contact">
+  <p class="big">Email us</p>
+  <p><a href="mailto:aaricon@gmail.com">aaricon@gmail.com</a></p>
+  <p style="color:var(--muted);font-size:.9rem">Include your iOS version and, if a price looks wrong, the store name. We usually reply within a few days.</p>
+</div>
+
+<h2>Nearby alerts aren't firing</h2>
+<p>Alerts trigger only when three things are true at once: the app has <strong>Always</strong> location permission, a store within about 0.3 miles reports a product you watch, and that store's price meets your target.</p>
+<ul>
+  <li>Check iOS Settings &rarr; Privacy &amp; Security &rarr; Location Services &rarr; spöt-nic is set to <strong>Always</strong>, with <strong>Precise Location</strong> on.</li>
+  <li>Confirm you have a price watch whose target is at or above what the store charges.</li>
+  <li>Low Power Mode and some battery settings delay background location. Test with them off.</li>
+  <li>Indoors and in dense blocks GPS drifts enough to miss a 500 m boundary. Alerts are best-effort, not a guarantee.</li>
+</ul>
+
+<h2>The permission says "While Using" and won't change</h2>
+<p>iOS decides when the "Always" upgrade prompt appears. spöt-nic asks for While Using first, then offers the upgrade when you create your first price watch, because that is when background alerts start to matter. If you dismissed the prompt, set it in iOS Settings &rarr; Location Services &rarr; spöt-nic.</p>
+
+<h2>Where do the prices come from?</h2>
+<p>From shelf prices reported through the Report tab: brand, flavor, strength, store, price and stock level. Reports live on your device; shared syncing across users is planned for a later version. Always check the shelf before buying, since prices and stock change.</p>
+
+<h2>How do I report a price?</h2>
+<p>Open the <strong>Report</strong> tab, choose the product and store, enter the shelf price, and optionally attach your current location so the store can become an alert target. Reporting the same store and product again updates the existing entry rather than duplicating it.</p>
+
+<h2>How do I delete my data?</h2>
+<p>Remove items individually in the app, or delete the app entirely. Everything spöt-nic stores lives on your device, so deleting the app removes all of it. There is no account to cancel and no server-side copy to request.</p>
+
+<h2>Why is there a 21+ check?</h2>
+<p>spöt-nic covers nicotine products, which are age-restricted. The app is intended for adults 21 and older and asks you to confirm that on first launch.</p>
+
+<h2>What spöt-nic doesn't do</h2>
+<p>It doesn't sell nicotine or tobacco products, doesn't take orders, and links to no checkout. It compares prices people report. Version 1.0 shows no ads and contains no analytics or tracking software.</p>
+
+<footer>
+  <p>See the <a href="privacy.html">Privacy Policy</a> for how location and your data are handled.</p>
+</footer>
+</main>
+</body>
+</html>
